@@ -16,9 +16,9 @@
   "author": "suzuki3jp",
   "license": "MIT",
   "devDependencies": {
-    "@types/node": "20.19.43"
+    "@types/node": "26.6.11"
   },
   "dependencies": {
-    "valibot": "1.4.2"
+    "valibot": "1.5.0"
   }
 }

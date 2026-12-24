@@ -19,19 +19,19 @@
     "@playlistwizard/db": "workspace:*",
     "@playlistwizard/playlist-action-job": "workspace:*",
     "@playlistwizard/shared": "workspace:*",
-    "@sentry/cloudflare": "10.73.0",
-    "better-auth": "1.7.13",
+    "@sentry/cloudflare": "10.76.2",
+    "better-auth": "1.7.30",
     "drizzle-orm": "0.45.4",
-    "hono": "4.13.14",
+    "hono": "4.13.26",
     "pg": "8.23.1",
-    "valibot": "1.4.2"
+    "valibot": "1.5.0"
   },
   "devDependencies": {
-    "@cloudflare/workers-types": "5.20261026.1",
-    "@types/node": "20.19.43",
+    "@cloudflare/workers-types": "5.20261217.1",
+    "@types/node": "26.6.11",
     "@types/pg": "8.23.1",
-    "dotenv-cli": "11.0.0",
+    "dotenv-cli": "11.1.0",
     "typescript": "7.0.2",
-    "wrangler": "4.149.0"
+    "wrangler": "4.176.0"
   }
 }

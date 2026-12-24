@@ -19,9 +19,9 @@
     "@playlistwizard/playlist-action-job": "workspace:*",
     "@playlistwizard/api": "workspace:*",
     "@playlistwizard/shared": "workspace:*",
-    "hono": "4.13.14"
+    "hono": "4.13.26"
   },
   "devDependencies": {
-    "@types/node": "20.19.43"
+    "@types/node": "26.6.11"
   }
 }
