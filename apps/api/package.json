@@ -20,9 +20,9 @@
     "@playlistwizard/playlist-action-job": "workspace:*",
     "@playlistwizard/shared": "workspace:*",
     "@sentry/cloudflare": "10.76.2",
-    "better-auth": "1.7.31",
+    "better-auth": "1.7.32",
     "drizzle-orm": "0.45.4",
-    "hono": "4.13.27",
+    "hono": "4.13.28",
     "pg": "8.23.1",
     "valibot": "1.5.0"
   },
@@ -32,6 +32,6 @@
     "@types/pg": "8.23.1",
     "dotenv-cli": "11.1.0",
     "typescript": "7.0.2",
-    "wrangler": "4.176.1"
+    "wrangler": "4.176.2"
   }
 }
