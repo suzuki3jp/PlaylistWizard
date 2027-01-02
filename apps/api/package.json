@@ -32,6 +32,6 @@
     "@types/pg": "8.23.1",
     "dotenv-cli": "11.1.0",
     "typescript": "7.1.2",
-    "wrangler": "4.176.2"
+    "wrangler": "4.177.0"
   }
 }
